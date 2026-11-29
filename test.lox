@@ -1,0 +1,44 @@
+// this a comment
+
+(( )) // grouping stuff
+
+!*+-/<> <= == // operators
+
+"hello world"
+
+// multiline string
+"hello
+world"
+
+
+// number
+1122
+1122.12
+
+// identifier
+
+my_bar
+_foo
+
+// keyword
+if for while class return
+
+
+/* multi-line comment
+   a comment
+   hello dear
+	/* test
+   	test1 */
+	// test
+	
+*/
+
+nil
+
+
+/* 
+	// abc
+	/* hei */
+*/
+
+return
